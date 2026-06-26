@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Up Light Rental for Events: Transform Any Venue with Color</title>
+
+<!-- INDEXING: allow Google to index and follow -->
+<meta name="robots" content="index, follow">
+
+<!-- CANONICAL: must be THIS page's own Wasmer URL (self-referencing).
+     After deploy, replace with your real URL, e.g. https://your-app.wasmer.app/ -->
+<link rel="canonical" href="https://YOUR-APP.wasmer.app/" />
+
+<!-- GSC VERIFICATION: paste the meta tag from Google Search Console on the next line -->
+<!-- <meta name="google-site-verification" content="PASTE-YOUR-CODE-HERE" /> -->
+
+<meta name="description" content="A guide to up light rental for events — how uplighting works, where to place it, color and control options, and what to plan for at any NYC venue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0a14;
+    --bg-2:#16101f;
+    --surface:#1e1729;
+    --text:#efe9f5;
+    --muted:#a99cba;
+    --magenta:#e0457b;
+    --magenta-light:#ec6394;
+    --line:#2c2238;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,sans-serif;font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:730px;margin:0 auto;padding:0 22px;}
+
+  header.site{background:var(--bg-2);border-bottom:1px solid var(--line);}
+  .bar{max-width:730px;margin:0 auto;padding:18px 22px;display:flex;align-items:center;gap:11px;}
+  .logo{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--magenta),#7b4fe0);flex:none;}
+  .brand{font-family:"Lexend",sans-serif;font-weight:800;letter-spacing:-.01em;font-size:1.12rem;}
+
+  .hero{padding:58px 0 34px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-family:"Lexend",sans-serif;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;color:var(--magenta-light);margin:0 0 16px;}
+  h1{font-family:"Lexend",sans-serif;font-weight:800;line-height:1.05;font-size:clamp(2.1rem,6vw,3.3rem);margin:0 0 18px;letter-spacing:-.02em;}
+  .lede{font-size:1.16rem;color:var(--muted);margin:0;max-width:60ch;}
+
+  article{padding:34px 0 8px;}
+  h2{font-family:"Lexend",sans-serif;font-weight:700;font-size:1.5rem;margin:42px 0 12px;letter-spacing:-.01em;}
+  h3{font-family:"Lexend",sans-serif;font-weight:600;font-size:1.08rem;margin:24px 0 4px;color:var(--magenta-light);}
+  p{margin:0 0 18px;}
+  a{color:var(--magenta-light);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  a:hover{color:var(--text);}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0 26px;}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;}
+  .card h3{margin:0 0 6px;}
+  .card p{margin:0;font-size:.95rem;color:var(--muted);}
+  @media(max-width:560px){.grid{grid-template-columns:1fr;}}
+
+  .note{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--magenta);border-radius:10px;padding:20px 22px;margin:28px 0;}
+  .note p{margin:0;}
+
+  ul.list{margin:0 0 18px;padding-left:0;list-style:none;}
+  ul.list li{padding:0 0 10px 26px;position:relative;}
+  ul.list li::before{content:"";position:absolute;left:3px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--magenta);}
+
+  .cta{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:32px 26px;margin:42px 0 14px;text-align:center;}
+  .cta h2{margin:0 0 10px;}
+  .cta p{color:var(--muted);margin:0 0 20px;}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--magenta),#7b4fe0);color:#fff;font-family:"Lexend",sans-serif;font-weight:700;letter-spacing:.02em;padding:13px 30px;border-radius:8px;text-decoration:none;}
+  .btn:hover{opacity:.92;color:#fff;}
+
+  .related{border-top:1px solid var(--line);margin-top:34px;padding:22px 0;}
+  .related h3{margin:0 0 10px;color:var(--magenta-light);}
+  .related ul{margin:0;padding-left:20px;}
+  .related li{margin:0 0 8px;color:var(--muted);}
+
+  footer.site{border-top:1px solid var(--line);margin-top:18px;padding:26px 0 42px;color:var(--muted);font-size:.9rem;text-align:center;}
+  footer.site a{color:var(--muted);}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="bar"><span class="logo"></span><span class="brand">GlowRoom NYC</span></div>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Event Lighting · New York City</p>
+    <h1>Up Light Rental for Events</h1>
+    <p class="lede">A plain venue and a transformed one are often just a set of uplights apart. The right wash of color turns blank walls into atmosphere. Here's how uplighting works and how to use it well.</p>
+  </section>
+
+  <article>
+    <p>Uplighting is one of the simplest, highest-impact ways to change the feel of a room. Small fixtures placed on the floor cast light upward along walls, columns, and drapes &mdash; bathing the space in any color you choose. An affordable <a href="https://avequipmentrental.nyc/" rel="noopener">Up light Rental</a> turns a bare hall into a branded, moody, or romantic setting in minutes, with no permanent changes to the venue.</p>
+
+    <h2>Where uplights make a difference</h2>
+    <div class="grid">
+      <div class="card"><h3>Walls &amp; perimeters</h3><p>Wash the edges of a room in color to instantly set the mood and hide plain surfaces.</p></div>
+      <div class="card"><h3>Drapes &amp; backdrops</h3><p>Light fabric from below for a soft, elegant glow behind a stage or head table.</p></div>
+      <div class="card"><h3>Columns &amp; features</h3><p>Highlight architectural details to add depth and drama to the space.</p></div>
+      <div class="card"><h3>Brand colors</h3><p>Match the lighting to a company's or couple's palette for a cohesive look.</p></div>
+    </div>
+
+    <h2>Color and control</h2>
+    <p>Modern uplights are LED and RGB-capable, meaning they can produce nearly any color and even change throughout the event. Basic units are set-and-forget; DMX-controlled fixtures can be programmed to shift colors, dim, or pulse in time with a program. For most events, a single color that matches the theme &mdash; warm amber, deep blue, brand purple &mdash; is all it takes to elevate the room.</p>
+
+    <div class="note">
+      <p><strong>Battery vs. wired matters.</strong> Battery-powered, wireless uplights can be placed anywhere without taping cables across the floor &mdash; a big advantage in venues where outlets are scarce or trip hazards are a concern.</p>
+    </div>
+
+    <h2>What to plan for</h2>
+    <ul class="list">
+      <li><strong>How many fixtures</strong> &mdash; roughly one every 8 to 10 feet along the walls you want lit.</li>
+      <li><strong>Power or batteries</strong> depending on the venue layout.</li>
+      <li><strong>Color choice</strong> tied to your theme or brand.</li>
+      <li><strong>Placement</strong> that flatters the room and avoids glare in guests' eyes.</li>
+    </ul>
+
+    <div class="cta">
+      <h2>Ready to Transform Your Venue?</h2>
+      <p>Get wireless uplights in your colors, placed and set up for your NYC event.</p>
+      <a class="btn" href="https://avequipmentrental.nyc/" rel="noopener">Explore Up Light Rentals</a>
+    </div>
+
+    <div class="related">
+      <h3>More event production guides</h3>
+      <ul>
+        <li><a href="https://speaker-rental-two.vercel.app/" rel="noopener">Speaker Rental for Events</a> &mdash; sound systems.</li>
+        <li><a href="https://microphonerentalnyc.acftcalculator07.workers.dev/" rel="noopener">Microphone Rental in NYC</a> &mdash; wireless and wired mics.</li>
+        <li><a href="https://round-stage-rental-nyc.onrender.com/" rel="noopener">Round Stage Rental in NYC</a> &mdash; circular event staging.</li>
+      </ul>
+    </div>
+  </article>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p>A planning guide to <a href="https://avequipmentrental.nyc/" rel="noopener">Up light Rental</a> and event lighting in New York City.</p>
+  </div>
+</footer>
+
+</body>
+</html>
